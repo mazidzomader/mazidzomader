@@ -1,5 +1,4 @@
-<img width="100%" height="auto" alt="Coding" src="https://raw.githubusercontent.com/mazidzomader/ScrapRepo/refs/heads/main/Secret%20Wars%20Marvel%20GIF.gif">
-
+<p align="center"> <img width="600" alt="Coding" src="https://raw.githubusercontent.com/mazidzomader/ScrapRepo/refs/heads/main/Secret%20Wars%20Marvel%20GIF.gif">
 <h1 align="center">Hello, this is MAZID 👋</h1>
 
 <p align="center">
