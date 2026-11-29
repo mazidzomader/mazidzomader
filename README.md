@@ -1,3 +1,142 @@
+<img width="100%" height="auto" alt="Coding" src="https://raw.githubusercontent.com/mazidzomader/ScrapRepo/refs/heads/main/Secret%20Wars%20Marvel%20GIF.gif">
+
+<h1 align="center">Hello, this is MAZID 👋</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=CC33FF&center=true&vCenter=true&width=700&lines=Have+faith+in+GOD+and+rely+on+yourself;CS+undergrad+%40+BRAC+University" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/mazidzomader?style=for-the-badge&logo=github&label=Followers&color=236ad3" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=mazidzomader&style=for-the-badge&label=Profile+Views&color=cc33ff" alt="Profile views" />
+</p>
+
+## 👤 About Me
+
+- ⚔️ I'm an undergraduate student.
+- 🏛️ Currently pursuing my **Computer Science** degree at **BRAC University**.
+- 🔭 Currently working on: **OMRCheck**
+- 🌱 Currently learning: **Vision-Language Models (VLMs)** and **Generative AI**
+- 🤝 Open to collaborating on: *open-source, projects, study groups*
+- 📩 Reach me at [contact.mazidzomader@gmail.com](mailto:contact.mazidzomader@gmail.com)
+
+## 🎓 Education
+
+| | |
+|---|---|
+| **Institution** | BRAC University |
+| **Degree** | B.Sc. in Computer Science |
+| **Status** | Undergraduate student |
+
+## 🌐 Socials
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdullah-al-mazid-zomader)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.mazidzomader@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mazidzomader)
+
+## 💻 Tech Stack
+
+<table align="center">
+  <tr>
+    <td align="center"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,java,kotlin,js,php" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>MERN Stack</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" alt="MERN" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Web &amp; Frameworks</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,django" alt="Web" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Database</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Database" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,latex,md" alt="Tools" /></td>
+  </tr>
+</table>
+
+### 🤖 AI / ML
+
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+</p>
+
+<details>
+<summary><b>✨ A bit more about me (click to expand)</b></summary>
+<br>
+
+- 💬 **Ask me about:** how Badhanou worked out that the dot product was the right fit. It's a story I enjoy telling.
+- 📸 **Fun fact:** I'm into photography and enjoy capturing moments through a lens.
+- 🎯 **Goal:** to live a life of integrity and, when my time comes, leave this world peacefully and with respect.
+- 📫 **Best way to reach me:** drop me an email at [contact.mazidzomader@gmail.com](mailto:contact.mazidzomader@gmail.com).
+
+</details>
+
+## 🚀 Projects
+
+- 📝 **[OMRCheck](https://github.com/mazidzomader/OMRCheck)**: an OMR (Optical Mark Recognition) sheet checking project.
+
+## 🔬 Currently Exploring
+
+- 👁️ **Vision-Language Models (VLMs)**
+- ✨ **Generative AI**
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=mazidzomader&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true" />
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mazidzomader&layout=compact&theme=dracula&hide_border=true" />
+</p>
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img alt="Contribution graph" src="https://ghchart.rshah.org/57ff5c/mazidzomader" width="100%" />
+</p>
+
+## 🏆 Quick Links
+
+<p align="center">
+  <a href="https://github.com/mazidzomader?tab=repositories&sort=stargazers">
+    <img alt="Repositories" src="https://img.shields.io/badge/Repositories-Browse-55960c?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://github.com/mazidzomader?tab=followers">
+    <img alt="Follow" src="https://img.shields.io/github/followers/mazidzomader?label=Follow&style=for-the-badge&logo=github&color=236ad3" />
+  </a>
+  <a href="https://github.com/mazidzomader?tab=stars">
+    <img alt="Starred" src="https://img.shields.io/badge/Starred-Repos-e3b341?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+## 🤝 Let's Connect
+
+<p align="center">
+  Thanks for stopping by! Feel free to reach out or follow along. ⭐<br><br>
+  <a href="https://linkedin.com/in/abdullah-al-mazid-zomader">
+    <img src="https://img.shields.io/badge/Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:contact.mazidzomader@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+---
+
+<!-- ===================== OLD COMMENTS (kept for reference) ===================== -->
+
+<!-- Removed typing line: "Go with the flow, top of the line..." (URL-encoded: Go+with+the+flow%2C+top+of+the+line...) -->
+
 <!-- <table align="center" width="100%">
   <tr>
     <td width="50%" align="center">
@@ -18,23 +157,10 @@
   </tr>
 </table> -->
 
-<img width="100%" height="auto" alt="Coding" src="https://raw.githubusercontent.com/mazidzomader/ScrapRepo/refs/heads/main/Secret%20Wars%20Marvel%20GIF.gif">
-
-<h1 align="center"> Hello, This is MAZID</h1>
-
-- ⚔️ I'm an undergraduate student .
-
-- 🏛️ Currently pursuing my **Computer Science** degree at BRAC University
-
-- 📩 Reach me via contact.mazidzomader@gmail.com
-
 <!-- <p align="center">
         <a href="https://github.com/DenverCoder1/readme-typing-svg"> 
     <img src="https://readme-typing-svg.herokuapp.com?color=cc33ff&width=1000&height=45&lines=Have+faith+in+GOD+and+rely+on+yourself;GO+WITH+THE+FLOW,+TOP+OF+THE+LINE....;&center=true"></a>
 </p> -->
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abdullah-al-mazid-zomader) 
 
 <!--## Incidents:
 - CSE111: Daily lab evaluation and viva were introduced
@@ -53,106 +179,4 @@
 
 ``May the Almighty never give such luck to anyone, not even my enemy :)``-->
 
-# 💻 Tech Stack:
-
-<div style="display: flex; align-items: flex-start; justify-content: center">
-<table align="center">
-  <tr>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
-      </a>
-      <br>Python
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
-      <br>JavaScript
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="65" height="65" />
-      <br>MySQL
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="icon" width="65" height="65" />
-      <br>Django
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="65" height="65" />
-      <br>Github
-    </td>
-    <td align="center" width="96"> 
-        <img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" width="48" height="48" alt="Git" />
-      <br>Git
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" />
-      <br>HTML5
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" />
-      <br>CSS
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VsCode" />
-      <br>VsCode
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" />
-      <br>Java
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=kotlin" width="48" height="48" alt="Kotlin" />
-      <br>Kotlin
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="PHP" />
-      <br>PHP
-    </td>
-    <td align="center" width="96">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" width="48" height="48" alt="LaTeX" />
-      <br>LaTeX
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=md" width="48" height="48" alt="Markdown" />
-      <br>Markdown
-    </td>
-  </tr>
-</table>
-</div>
-<br>
-
-
-# 📊 GitHub Stats:
-
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=mazidzomader&theme=dracula&hide_border=true&v=2" alt="GitHub Streak" />
-  </a>
-</p>
-
-# 📊 GitHub Activity
-
-![github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mazidzomader&bg_color=0d1117&color=58a6ff&line=1f6feb&point=57ff5c&area=true&hide_border=true)
-
-
-
-<p align="center">
-  <a href="https://github.com/mazidzomader?tab=repositories&sort=stargazers">
-    <img alt="total stars" title="Total stars on GitHub"
-      src="https://custom-icon-badges.herokuapp.com/badge/dynamic/json?logo=star&color=55960c&labelColor=488207&label=Stars&style=for-the-badge&query=%24.stars&url=https://api.github-star-counter.workers.dev/user/mazidzomader"/>
-  </a>
-
-  <a href="https://github.com/mazidzomader?tab=followers">
-    <img alt="followers" title="Follow me on GitHub"
-      src="https://custom-icon-badges.herokuapp.com/github/followers/mazidzomader?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/>
-  </a>
-</p>
-
-
-
----
-<!---[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/username) >
-
-
+<!---[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/username) -->
