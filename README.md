@@ -16,7 +16,7 @@
 - 🏛️ Currently pursuing my **Computer Science** degree at **BRAC University**.
 - 🔭 Currently working on: **OMRCheck**
 - 🌱 Currently learning: **Vision-Language Models (VLMs)** and **Generative AI**
-- 🤝 Open to collaborating on: *open-source, projects, study groups*
+- 🤝 Open to collaborating on: ***research***, *projects, study groups*
 - 📩 Reach me at [contact.mazidzomader@gmail.com](mailto:contact.mazidzomader@gmail.com)
 
 ## 🎓 Education
