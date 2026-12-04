@@ -33,7 +33,7 @@
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.mazidzomader@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mazidzomader)
 
-##💻 Tech Stack
+### 💻 Tech Stack
 <table align="center"> <tr> <td align="center"><b>Languages</b></td> <td><img src="https://skillicons.dev/icons?i=py,java,kotlin,js,php" alt="Languages" /></td> </tr> <tr> <td align="center"><b>Web &amp; Frameworks</b></td> <td><img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,django" alt="Web" /></td> </tr> <tr> <td align="center"><b>Database</b></td> <td><img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Database" /></td> </tr> <tr> <td align="center"><b>Tools</b></td> <td><img src="https://skillicons.dev/icons?i=git,github,vscode,latex,md" alt="Tools" /></td> </tr> </table>
 
 ### 🤖 AI / ML
